@@ -46,8 +46,8 @@ const Hero = () => {
           
           <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
             <div className="text-center">
-              <div className="text-3xl font-bold text-primary mb-2">3+</div>
-              <div className="text-muted-foreground">Projets réalisés</div>
+              <div className="text-3xl font-bold text-primary mb-2">4 ans</div>
+              <div className="text-muted-foreground">Années d'expérience</div>
             </div>
             <div className="text-center">
               <div className="text-3xl font-bold text-primary mb-2">CCNA</div>
