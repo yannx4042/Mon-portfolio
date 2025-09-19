@@ -3,9 +3,9 @@ import { Badge } from '@/components/ui/badge';
 
 const About = () => {
   const skills = [
-    { category: 'Développement Web', items: ['React', 'JavaScript', 'TypeScript', 'Node.js', 'HTML/CSS'] },
+    { category: 'Développement Web', items: ['React', 'JavaScript', 'HTML', 'CSS'] },
     { category: 'Réseau & Infrastructure', items: ['CCNA', 'Cisco', 'Routing', 'Switching', 'Network Security'] },
-    { category: 'Outils & Technologies', items: ['Git', 'Linux', 'Docker', 'MongoDB', 'API REST'] }
+    { category: 'Outils & Technologies', items: ['GitHub', 'Supabase'] }
   ];
 
   return (

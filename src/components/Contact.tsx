@@ -2,7 +2,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
-import { Mail, Phone, MapPin, Linkedin, Github } from 'lucide-react';
+import { Mail, Phone, MapPin } from 'lucide-react';
 
 const Contact = () => {
   return (
@@ -35,7 +35,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="font-medium">Email</p>
-                  <p className="text-muted-foreground">teki.david@example.com</p>
+                  <p className="text-muted-foreground">workspace.teki@gmail.com</p>
                 </div>
               </div>
 
@@ -45,7 +45,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="font-medium">Téléphone</p>
-                  <p className="text-muted-foreground">+33 6 XX XX XX XX</p>
+                  <p className="text-muted-foreground">+225 0704731899</p>
                 </div>
               </div>
 
@@ -55,19 +55,11 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="font-medium">Localisation</p>
-                  <p className="text-muted-foreground">France</p>
+                  <p className="text-muted-foreground">Abidjan, Côte d'Ivoire</p>
                 </div>
               </div>
             </div>
 
-            <div className="flex space-x-4 pt-6">
-              <Button variant="outline" size="icon">
-                <Linkedin className="w-5 h-5" />
-              </Button>
-              <Button variant="outline" size="icon">
-                <Github className="w-5 h-5" />
-              </Button>
-            </div>
           </div>
 
           <Card className="card-hover">

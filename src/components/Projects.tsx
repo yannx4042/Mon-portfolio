@@ -1,7 +1,9 @@
+import { useState } from 'react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { ExternalLink, Github } from 'lucide-react';
+import { Eye } from 'lucide-react';
+import ProjectModal from './ProjectModal';
 
 // Import images
 import project1Image from '@/assets/project-1-houty.png';
@@ -15,32 +17,39 @@ const Projects = () => {
       title: 'Houty Noir - Agence Digitale',
       description: 'Site web d\'une agence digitale moderne avec design sombre et rouge. Présentation des services, portfolio de réalisations et témoignages clients.',
       image: project1Image,
-      technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Responsive Design'],
-      features: ['Design moderne', 'Interface utilisateur intuitive', 'Optimisation SEO', 'Performance élevée'],
-      liveUrl: '#',
-      githubUrl: '#'
+      technologies: ['React', 'JavaScript', 'HTML', 'CSS'],
+      features: ['Design moderne', 'Interface utilisateur intuitive', 'Optimisation SEO', 'Performance élevée']
     },
     {
       id: 2,
       title: 'Digital Launchpad - Marketing Digital',
       description: 'Plateforme de marketing digital avec thème sombre et accents violets. Focus sur l\'analytics, SEO et stratégies de croissance.',
       image: project2Image,
-      technologies: ['React', 'JavaScript', 'CSS3', 'Animations CSS'],
-      features: ['Dashboard analytics', 'Stratégies personnalisées', 'Études de cas', 'Interface moderne'],
-      liveUrl: '#',
-      githubUrl: '#'
+      technologies: ['React', 'JavaScript', 'HTML', 'CSS'],
+      features: ['Dashboard analytics', 'Stratégies personnalisées', 'Études de cas', 'Interface moderne']
     },
     {
       id: 3,
       title: 'Prestige E-commerce',
       description: 'Site e-commerce avec design élégant et dégradés violets/roses. Interface utilisateur optimisée pour les ventes en ligne.',
       image: project3Image,
-      technologies: ['React', 'Node.js', 'MongoDB', 'Stripe API'],
-      features: ['Panier d\'achat', 'Paiement sécurisé', 'Gestion des stocks', 'Interface administrative'],
-      liveUrl: '#',
-      githubUrl: '#'
+      technologies: ['React', 'JavaScript', 'HTML', 'CSS'],
+      features: ['Panier d\'achat', 'Paiement sécurisé', 'Gestion des stocks', 'Interface administrative']
     }
   ];
+
+  const [selectedProject, setSelectedProject] = useState<typeof projects[0] | null>(null);
+  const [isModalOpen, setIsModalOpen] = useState(false);
+
+  const openModal = (project: typeof projects[0]) => {
+    setSelectedProject(project);
+    setIsModalOpen(true);
+  };
+
+  const closeModal = () => {
+    setIsModalOpen(false);
+    setSelectedProject(null);
+  };
 
   return (
     <section id="projets" className="py-24">
@@ -99,18 +108,25 @@ const Projects = () => {
                 </div>
 
                 <div className="flex gap-2">
-                  <Button size="sm" className="flex-1">
-                    <ExternalLink className="w-4 h-4 mr-2" />
-                    Voir le site
-                  </Button>
-                  <Button variant="outline" size="sm">
-                    <Github className="w-4 h-4" />
+                  <Button 
+                    size="sm" 
+                    className="flex-1"
+                    onClick={() => openModal(project)}
+                  >
+                    <Eye className="w-4 h-4 mr-2" />
+                    Voir
                   </Button>
                 </div>
               </CardContent>
             </Card>
           ))}
         </div>
+
+        <ProjectModal 
+          isOpen={isModalOpen}
+          onClose={closeModal}
+          project={selectedProject}
+        />
       </div>
     </section>
   );
