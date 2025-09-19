@@ -17,7 +17,7 @@ const Projects = () => {
       title: 'Houty Noir - Agence Digitale',
       description: 'Site web d\'une agence digitale moderne avec design sombre et rouge. Présentation des services, portfolio de réalisations et témoignages clients.',
       image: project1Image,
-      technologies: ['React', 'JavaScript', 'HTML', 'CSS'],
+      technologies: ['React'],
       features: ['Design moderne', 'Interface utilisateur intuitive', 'Optimisation SEO', 'Performance élevée']
     },
     {
@@ -25,7 +25,7 @@ const Projects = () => {
       title: 'Digital Launchpad - Marketing Digital',
       description: 'Plateforme de marketing digital avec thème sombre et accents violets. Focus sur l\'analytics, SEO et stratégies de croissance.',
       image: project2Image,
-      technologies: ['React', 'JavaScript', 'HTML', 'CSS'],
+      technologies: ['React'],
       features: ['Dashboard analytics', 'Stratégies personnalisées', 'Études de cas', 'Interface moderne']
     },
     {
@@ -33,7 +33,7 @@ const Projects = () => {
       title: 'Prestige E-commerce',
       description: 'Site e-commerce avec design élégant et dégradés violets/roses. Interface utilisateur optimisée pour les ventes en ligne.',
       image: project3Image,
-      technologies: ['React', 'JavaScript', 'HTML', 'CSS'],
+      technologies: ['React'],
       features: ['Panier d\'achat', 'Paiement sécurisé', 'Gestion des stocks', 'Interface administrative']
     }
   ];
